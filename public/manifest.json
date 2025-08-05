@@ -1,0 +1,20 @@
+{
+  "name": "test_vue2",
+  "short_name": "test_vue2",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "A Vue 2 PWA project",
+  "icons": [
+    {
+      "src": "./static/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./static/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
